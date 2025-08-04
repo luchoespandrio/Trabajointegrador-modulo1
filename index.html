@@ -1,62 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-  <title>Chat UI</title>
+    <title>Chat UI</title>
 </head>
 
 <body>
-  <section>
-    <aside class="sidebar">
-      <input type="search" placeholder="Search..." class="search">
-      <ul class="contact-list">
-        <li class="contact">
-          <img src="/avatar.jpeg" alt="imagen de perfil">
-          <div>
-            <h4>Vincent Porter</h4>
-            <!-- investigar ::before -->
-            <p class="status">left 7 mins ago</p>
-          </div>
-        </li>
-      </ul>
-    </aside>
-    <main class="chat">
-      <section>
-        <div class="chat-header">
-          <img src="avatar.jpeg" alt="imagen de perfil">
-          <h3>Aiden Chavez</h3>
-          <p>Last seen: 2 hours ago</p>
-        </div>
-        <div class="chat-actions">
-          <button title="Sacar foto">📷</button>
-          <button>🖼️</button>
-          <button>⚙️</button>
-          <button>❓</button>
-        </div>
-      </section>
-      <section class="chat-messages">
-        <div class="message sent">
-          <p>Hi Aiden, how are you? How is the project coming along?</p>
-          <p class="timestamp">10:10 AM, Today</p>
-        </div>
-        <div class="message received">
-          <p>Are we meeting today?</p>
-          <p class="timestamp">10:12 AM, Today</p>
-        </div>
-        <div class="message received">
-          <p>Project has been already finished and I have results to show you.</p>
-          <p class="timestamp">10:15 AM, Today</p>
-        </div>
-      </section>
-      <section class="chat-footer">
-        <input type="text" placeholder="Enter text here...">
-        <button>✈️</button>
-      </section>
-    </main>
-  </section>
+    <div class="chat-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <input type="search" placeholder="Search..." class="search-bar">
+            </div>
+            <ul class="contact-list">
+                <li class="contact">
+                    <img src="./avatar.jpeg" alt="Avatar de Vincent Porter">
+                    <div class="contact-info">
+                        <h4>Vincent Porter</h4>
+                        <p class="status">left 7 mins ago</p>
+                    </div>
+                </li>
+                <li class="contact active">
+                    <img src="./avatar.jpeg" alt="Avatar de Aiden Chavez">
+                    <div class="contact-info">
+                        <h4>Aiden Chavez</h4>
+                        <p class="status online">online</p>
+                    </div>
+                </li>
+                <li class="contact">
+                    <img src="./avatar.jpeg" alt="Avatar de Mike Thomas">
+                    <div class="contact-info">
+                        <h4>Mike Thomas</h4>
+                        <p class="status online">online</p>
+                    </div>
+                </li>
+                <li class="contact">
+                    <img src="./avatar.jpeg" alt="Avatar de Christian Kelly">
+                    <div class="contact-info">
+                        <h4>Christian Kelly</h4>
+                        <p class="status">left 10 hours ago</p>
+                    </div>
+                </li>
+                <li class="contact">
+                    <img src="./avatar.jpeg" alt="Avatar de Monica Ward">
+                    <div class="contact-info">
+                        <h4>Monica Ward</h4>
+                        <p class="status online">online</p>
+                    </div>
+                </li>
+                <li class="contact">
+                    <img src="./avatar.jpeg" alt="Avatar de Dean Henry">
+                    <div class="contact-info">
+                        <h4>Dean Henry</h4>
+                        <p class="status offline">offline since Oct 28</p>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="user-info">
+                    <img src="./avatar.jpeg" alt="Avatar de Aiden Chavez">
+                    <div class="user-details">
+                        <h3>Aiden Chavez</h3>
+                        <p>Last seen: 2 hours ago</p>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button title="Letra A">A</button>
+                    <button title="Adjuntar archivo">🖼️</button>
+                    <button title="Configuración">⚙️</button>
+                    <button title="Ayuda">❓</button>
+                </div>
+            </header>
+
+            <section class="chat-messages">
+                <div class="message sent">
+                    <p>Hi Aiden, how are you? How is the project coming along?</p>
+                    <span class="timestamp">10:10 AM, Today</span>
+                </div>
+                <div class="message received">
+                    <p>Are we meeting today?</p>
+                    <span class="timestamp">10:12 AM, Today</span>
+                </div>
+                <div class="message received">
+                    <p>Project has been already finished and I have results to show you.</p>
+                    <span class="timestamp">10:15 AM, Today</span>
+                </div>
+            </section>
+
+            <footer class="chat-footer">
+                <input type="text" placeholder="Enter text here...">
+            </footer>
+        </main>
+    </div>
 </body>
 
 </html>
