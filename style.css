@@ -30,4 +30,6 @@ section {
   width: 100%;
 }
 
-
+.contact-list {
+  list-style: none;
+}
