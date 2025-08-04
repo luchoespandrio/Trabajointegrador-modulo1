@@ -129,3 +129,27 @@ section {
   color: gray;
   margin-top: 5px;
 }
+
+/* --------- */
+
+.chat-footer {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #ccc;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.chat-footer button {
+  background-color: #0b93f6;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
